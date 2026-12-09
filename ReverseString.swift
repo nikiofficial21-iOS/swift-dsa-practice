@@ -6,7 +6,6 @@ import Playgrounds
     let fixedString = "GoodMorning"
     var reversedString = ""
     var count = fixedString.endIndex
-    
     while(count > fixedString.startIndex){
         count = fixedString.index(before: count)
         reversedString.append(fixedString[count])
@@ -36,8 +35,6 @@ import Playgrounds
     print(String(char))
     print("Space Complexity: O(n) ")
     print("Time Complexity: O(n) : The loop executes approximately n / 2 times and Converting a String into an Array of Characters takes O(n) time")
-    
-   
 }
 
 
